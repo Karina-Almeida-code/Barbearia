@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0f0f0f;
+color:white;
+}
+
+header{
+position:fixed;
+top:0;
+width:100%;
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(0,0,0,.85);
+z-index:1000;
+}
+
+.logo{
+font-size:1.8rem;
+font-weight:700;
+color:#c9a227;
+}
+
+nav{
+display:flex;
+gap:30px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#c9a227;
+}
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1622287162716-f311baa1a2b8?q=80&w=1600');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+padding:0 10%;
+}
+
+.hero-text{
+max-width:600px;
+}
+
+.hero-text span{
+color:#c9a227;
+letter-spacing:3px;
+}
+
+.hero-text h1{
+font-size:4rem;
+margin:20px 0;
+}
+
+.hero-text p{
+line-height:1.8;
+margin-bottom:30px;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#c9a227;
+color:black;
+text-decoration:none;
+font-weight:600;
+border-radius:50px;
+}
+
+section{
+padding:100px 10%;
+}
+
+.sobre{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+background:#161616;
+}
+
+.sobre img{
+width:100%;
+border-radius:20px;
+height:500px;
+object-fit:cover;
+}
+
+.sobre span{
+color:#c9a227;
+}
+
+.sobre h2{
+font-size:2.8rem;
+margin:15px 0;
+}
+
+.servicos{
+text-align:center;
+}
+
+.servicos h2{
+font-size:3rem;
+margin-bottom:50px;
+color:#c9a227;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1d1d1d;
+padding:40px 30px;
+border:1px solid rgba(201,162,39,.2);
+border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-color:#c9a227;
+}
+
+.card h3{
+margin-bottom:15px;
+color:#c9a227;
+}
+
+.galeria{
+background:#161616;
+}
+
+.titulo{
+text-align:center;
+margin-bottom:50px;
+}
+
+.titulo span{
+color:#c9a227;
+}
+
+.titulo h2{
+font-size:3rem;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+}
+
+.grid img{
+width:100%;
+height:350px;
+object-fit:cover;
+border-radius:15px;
+transition:.4s;
+}
+
+.grid img:hover{
+transform:scale(1.03);
+}
+
+.banner{
+height:300px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:
+linear-gradient(rgba(0,0,0,.7),rgba(0,0,0,.7)),
+url('https://images.unsplash.com/photo-1512690459411-b0fd1c86b8c8?q=80&w=1600');
+background-size:cover;
+background-position:center;
+}
+
+.banner h2{
+font-size:3rem;
+color:#c9a227;
+}
+
+footer{
+padding:60px 20px;
+text-align:center;
+background:black;
+}
+
+footer h2{
+color:#c9a227;
+margin-bottom:15px;
+}
+
+footer p{
+margin:10px 0;
+}
+
+@media(max-width:768px){
+
+header{
+flex-direction:column;
+gap:15px;
+}
+
+nav{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+.hero-text h1{
+font-size:2.7rem;
+}
+
+.sobre{
+grid-template-columns:1fr;
+}
+
+.sobre img{
+height:350px;
+}
+
+.grid{
+grid-template-columns:1fr;
+}
+
+.titulo h2,
+.servicos h2,
+.banner h2{
+font-size:2rem;
+}
+}
