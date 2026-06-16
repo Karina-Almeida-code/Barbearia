@@ -63,8 +63,10 @@ max-width:600px;
 }
 
 .hero-text span{
-color:#c9a227;
-letter-spacing:3px;
+    color: #c9a227;
+    letter-spacing: 3px;
+    position: relative;
+    top: 15px
 }
 
 .hero-text h1{
